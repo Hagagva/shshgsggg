@@ -1,4 +1,4 @@
-Name: MP-Manager-Lite-Core (2).zip
+Name: build-apk.yml
 MIME type: application/zip
 Compressed size: 20340630 bytes
 Entries: 4701
